@@ -1,6 +1,6 @@
 == pcm_set_context Function ==
 
-The '''pcm_set_context''' function is part of a Python extension for Oracle BRM. It allows changing the index of the connection array to the Oracle BRM Context Manager (CM), enabling up to 16 simultaneous connections with the CM by changing only the connection key (variable keyConn).
+The '''pcm_set_context''' function is part of a Python extension for Oracle BRM. It allows changing the index of the connection array to the Oracle BRM Context Manager (CM), enabling up to 16 simultaneous connections with the CM by changing only the connection key.
 
 === Description ===
 
