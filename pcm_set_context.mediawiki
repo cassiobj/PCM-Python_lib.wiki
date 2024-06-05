@@ -20,7 +20,7 @@ In case of an error, the `error` exception is raised.
 
 You can use the '''pcm_set_context''' function in your Python scripts to change the index of the connection array to the Oracle BRM Context Manager (CM). Here is an example code:
 
-```python
+```
 import PCMPy
 
 # Change the index to 3
@@ -33,4 +33,4 @@ try:
         print("Failed to change index.")
 except PCMPy.error as e:
     print("An error occurred:", str(e))
-```python
+```
