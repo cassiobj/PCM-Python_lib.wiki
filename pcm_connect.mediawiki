@@ -8,7 +8,7 @@ The '''pcm_connect''' function connects to the Context Manager of Oracle BRM.
 
 === Parameters ===
 
-The '''pcm_connect''' function does not accept any parameters.
+* '''database (optional)''': Number (long number) of CM database do connect.
 
 === Return Value ===
 
@@ -23,7 +23,7 @@ In case of an error, the `error` exception is raised.
 
 You can use the '''pcm_connect''' function in your Python scripts to establish a connection to the Context Manager of Oracle BRM. Here is an example code:
 
-```python
+```
 import PCMPy
 
 try:
@@ -34,3 +34,18 @@ try:
 except PCMPy.error as e:
     print("An error occurred:", str(e))
 ```
+
+or
+
+```
+import PCMPy
+
+try:
+    if PCMPy.pcm_connect(393217):
+        print("Connection to the Context Manager established successfully!")
+    else:
+        print("Failed to establish connection to the Context Manager.")
+except PCMPy.error as e:
+    print("An error occurred:", str(e))
+```
+
