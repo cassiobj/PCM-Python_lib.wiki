@@ -1,4 +1,4 @@
-== pcm_get_poid_number Function ==
+== pcm_get_poid_type Function ==
 
 The '''pcm_get_poid_type''' function is part of a Python extension for Oracle BRM. It returns type or class from poid number.
 
