@@ -1,4 +1,4 @@
-== pcm_get_field_spec Function ==
+== pcm_get_poid_dbFunction ==
 
 The '''pcm_get_poid_db''' function is part of a Python extension for Oracle BRM. It returns database number from poid.
 
