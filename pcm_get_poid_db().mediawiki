@@ -31,3 +31,5 @@ database =  PCMPy.pcm_get_poid_db("0.0.0.1 /invoice 226060 0")
 print(database)
 
 ```
+
+Returns 1
