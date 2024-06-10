@@ -26,7 +26,7 @@ import PCMPy
 ...
 ...
 
-database =  PCMPy.pcm_get_poid_db("0.0.0.1 /invoice 226060 0")
+database =  PCMPy.pcm_get_poid_number("0.0.0.1 /invoice 226060 0")
 
 print(database)
 
