@@ -1,4 +1,4 @@
-== pcm_get_poid_numberFunction ==
+== pcm_get_poid_number Function ==
 
 The '''pcm_get_poid_number''' function is part of a Python extension for Oracle BRM. It returns number from poid number.
 
