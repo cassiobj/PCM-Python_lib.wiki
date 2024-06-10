@@ -1,0 +1,33 @@
+== pcm_get_field_spec Function ==
+
+The '''pcm_get_poid_db''' function is part of a Python extension for Oracle BRM. It returns database number from poid.
+
+=== Description ===
+
+The '''pcm_get_poid_db''' retrieves database number from complete poid string.
+
+=== Parameters ===
+
+* '''poid''': complete poid in string format.
+
+=== Return Value ===
+
+Long number with database poid number.
+
+The function returns null case database number not found.
+
+In case of an error, the `error` exception is raised.
+
+=== Usage ===
+
+```
+import PCMPy
+...
+...
+...
+
+database =  PCMPy.pcm_get_poid_db("0.0.0.1 /invoice 226060 0")
+
+print(database)
+
+```
