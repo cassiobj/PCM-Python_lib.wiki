@@ -22,6 +22,7 @@ In case of an error, the `error` exception is raised.
 
 You can use the '''pcm_op''' function in your Python scripts to execute opcodes of the Oracle BRM system. Here is an example code:
 
+Using string flist
 ```
 import PCMPy
 
@@ -36,8 +37,31 @@ try:
 except PCMPy.error as e:
     print("An error occurred:", str(e))
 ```
+Using array flist
+```
+import PCMPy
 
-Example of XML
+data = {
+    "PIN_FLD_POID": "0.0.0.1 /dd/fields -1 0",       
+    "PIN_FLD_FIELD": [
+        {
+            "PIN_FLD_FIELD_NAME": "PIN_FLD_DUE_T",
+            "PIN_FLD_FIELD_NUM": 0
+        }
+    ]
+}
+
+
+try:
+    result = PCMPy.pcm_op(PCMPy.PCM_OP_SDK_GET_FLD_SPECS, data, 0)
+    print("Result:", result)
+except PCMPy.error as e:
+    print("An error occurred:", str(e))
+```
+
+
+
+Example of return XML
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <root>
