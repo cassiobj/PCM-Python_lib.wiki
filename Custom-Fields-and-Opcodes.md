@@ -18,7 +18,7 @@ parse_pcmpy_custom_ops_fdls.pl -I <input file> -O <output file>
         -O      output file
 </pre>
 
-You can concatenate custom_flds.h and custom_flds.h into one single file to convert.<br>
+You can concatenate custom_flds.h and custom_ops.h into one single file to convert.<br>
 **Example:**
 <pre>
 cat custom_flds.h custom_ops.h > prov.h
