@@ -7,7 +7,7 @@ Just like in Oracle BRM custom processes in C/C++, to use custom fields and opco
 Number of opcode or field must be less or equal than 9999999(7 digits).<br>
 Max size for field or opcode name is 60 characters.
 
-## parse_phppcm_custom_ops_fdls.pl
+## parse_pcmpy_custom_ops_fdls.pl
 
 This script will convert include header fiels for custom fields and opcodes into a csv table to be loaded in memory later.<br>
 **SYNTAX:**
