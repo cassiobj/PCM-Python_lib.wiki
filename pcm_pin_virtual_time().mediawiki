@@ -1,0 +1,31 @@
+== pcm_pin_virtual_time Function ==
+
+The '''pcm_pin_virtual_time''' function is part of a Python extension for Oracle BRM. It returns pin virtual time from Oracle BRM System.
+
+=== Description ===
+
+The '''pcm_pin_virtual_time''' returns pin virtual time from Oracle BRM System in long number for unix timestamps .
+
+=== Parameters ===
+
+* No parameter is needed.
+
+=== Return Value ===
+
+The function returns a long number in unix timestamp format.
+
+=== Usage ===
+
+```
+import PCMPy
+import datetime
+
+now = datetime.datetime.fromtimestamp(PCMPy.pcm_pin_virtual_time())
+
+print(now)
+```
+
+Return Example
+```
+2023-11-21 10:42:07
+```
